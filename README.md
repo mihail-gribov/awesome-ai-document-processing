@@ -186,6 +186,7 @@ Does the document say X? Which of these categories applies? Zero-shot unless not
 | [deberta-v3-large-zeroshot-v2.0](https://huggingface.co/MoritzLaurer/deberta-v3-large-zeroshot-v2.0) | encoder | Zero-shot classification via entailment | MIT | 216k ↓/mo |
 | [Decision 3.0 (d3)](https://huggingface.co/vllm-sr/d3) | LLM | Family from 0.6B (d3-edge) to 27B. Choice, yes/no and score questions about one input answered together, a probability for every answer, no generated text. No separate "not stated" output | Apache-2.0 | 2.4k ↓/mo |
 | [GLiClass](https://github.com/Knowledgator/GLiClass) | encoder | Zero-shot classification, many labels in one pass | Apache-2.0 | 0.6k ★ |
+| [Inola Decider](https://inola.ai/docs/models/decider/) | hosted API | Several questions about one document in one request; each answer has a probability, plus the probability that the document does not say. The document is billed once for all questions | proprietary, free plan | — |
 | [nli-deberta-v3-base](https://huggingface.co/cross-encoder/nli-deberta-v3-base) | encoder | Entailment / contradiction / neutral for a claim and a text | Apache-2.0 | 207k ↓/mo |
 | [QEV-2B](https://huggingface.co/ken-jo/QEV-2B) | small LM | Questions over text and images. Calibrated option probabilities (ECE 0.018 after temperature scaling) plus an abstain signal with per-type thresholds | Apache-2.0 | 0.1k ↓/mo |
 | [SetFit](https://github.com/huggingface/setfit) | encoder | Few-shot classifier from a handful of examples | Apache-2.0 | 3k ★ |
