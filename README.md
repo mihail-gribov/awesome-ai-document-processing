@@ -168,6 +168,7 @@ Does the document say X? Which of these categories applies? Zero-shot unless not
 |---|---|---|---|---|
 | [deberta-v3-large-zeroshot-v2.0](https://huggingface.co/MoritzLaurer/deberta-v3-large-zeroshot-v2.0) | encoder | Zero-shot classification via entailment | MIT | 284k ↓/mo |
 | [GLiClass](https://github.com/Knowledgator/GLiClass) | encoder | Zero-shot classification, many labels in one pass | Apache-2.0 | 0.6k ★ |
+| [Inola Decider](https://inola.ai/docs/models/decider/) | hosted API | Several questions about one document in one request; each answer has a probability, plus the probability that the document does not say. The document is billed once for all questions | proprietary, free plan | — |
 | [nli-deberta-v3-base](https://huggingface.co/cross-encoder/nli-deberta-v3-base) | encoder | Entailment / contradiction / neutral for a claim and a text | Apache-2.0 | 229k ↓/mo |
 | [SetFit](https://github.com/huggingface/setfit) | encoder | Few-shot classifier from a handful of examples | Apache-2.0 | 3k ★ |
 
