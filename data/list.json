@@ -1,0 +1,841 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "Camelot",
+   "url": "https://github.com/camelot-dev/camelot",
+   "kind": "stars",
+   "value": 3865,
+   "updated": "2026-12-27"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "deepdoctection",
+   "url": "https://github.com/deepdoctection/deepdoctection",
+   "kind": "stars",
+   "value": 3297,
+   "updated": "2026-12-19"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "Docling",
+   "url": "https://github.com/docling-project/docling",
+   "kind": "stars",
+   "value": 72512,
+   "updated": "2026-12-27"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "Granite Docling V2",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "kind": "downloads",
+   "value": 75862,
+   "updated": "2026-12-04"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "GROBID",
+   "url": "https://github.com/grobidOrg/grobid",
+   "kind": "stars",
+   "value": 5290,
+   "updated": "2026-12-27"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "LiteParse",
+   "url": "https://github.com/run-llama/liteparse",
+   "kind": "stars",
+   "value": 13807,
+   "updated": "2026-12-26"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "Marker",
+   "url": "https://github.com/datalab-to/marker",
+   "kind": "stars",
+   "value": 41361,
+   "updated": "2026-12-23"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "MarkItDown",
+   "url": "https://github.com/microsoft/markitdown",
+   "kind": "stars",
+   "value": 204933,
+   "updated": "2026-12-14"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "kind": "stars",
+   "value": 87528,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "MiniCPM-OCR",
+   "url": "https://huggingface.co/openbmb/MiniCPM-OCR-1.0",
+   "kind": "downloads",
+   "value": 532436,
+   "updated": "2026-11-08"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "OCRia-1",
+   "url": "https://huggingface.co/llamaindex/OCRia-1",
+   "kind": "downloads",
+   "value": 266190,
+   "updated": "2026-11-25"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "OpenDataLoader PDF",
+   "url": "https://github.com/opendataloader-project/opendataloader-pdf",
+   "kind": "stars",
+   "value": 30808,
+   "updated": "2026-12-23"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "Open Parse",
+   "url": "https://github.com/Filimoa/open-parse",
+   "kind": "stars",
+   "value": 3148,
+   "updated": "2026-05-17"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "OvisOCR3",
+   "url": "https://huggingface.co/ATH-MaaS/OvisOCR3",
+   "kind": "downloads",
+   "value": 171862,
+   "updated": "2026-12-08"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "PaddleOCR-VL",
+   "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8",
+   "kind": "downloads",
+   "value": 127326,
+   "updated": "2026-12-17"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "pdfplumber",
+   "url": "https://github.com/jsvine/pdfplumber",
+   "kind": "stars",
+   "value": 11001,
+   "updated": "2026-11-21"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "PyMuPDF",
+   "url": "https://github.com/pymupdf/PyMuPDF",
+   "kind": "stars",
+   "value": 11399,
+   "updated": "2026-12-27"
+  },
+  {
+   "section": "Document parsing and conversion (PDF to Markdown)",
+   "name": "Unstructured",
+   "url": "https://github.com/Unstructured-IO/unstructured",
+   "kind": "stars",
+   "value": 16045,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Chunking",
+   "name": "Chonkie",
+   "url": "https://github.com/feyninc/chonkie",
+   "kind": "stars",
+   "value": 4874,
+   "updated": "2026-12-26"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "bge-m3",
+   "url": "https://huggingface.co/BAAI/bge-m3",
+   "kind": "downloads",
+   "value": 26301276,
+   "updated": "2024-07-03"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "FlagEmbedding",
+   "url": "https://github.com/FlagOpen/FlagEmbedding",
+   "kind": "stars",
+   "value": 12445,
+   "updated": "2026-10-27"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "jina-embeddings-v3",
+   "url": "https://huggingface.co/jinaai/jina-embeddings-v3",
+   "kind": "downloads",
+   "value": 891270,
+   "updated": "2026-04-08"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "MTEB",
+   "url": "https://github.com/embeddings-benchmark/mteb",
+   "kind": "stars",
+   "value": 3562,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "multilingual-e5-large",
+   "url": "https://huggingface.co/intfloat/multilingual-e5-large",
+   "kind": "downloads",
+   "value": 7386706,
+   "updated": "2026-04-02"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "Nemotron-3.5-Embed-1B",
+   "url": "https://huggingface.co/nvidia/Nemotron-3.5-Embed-1B-BF16",
+   "kind": "downloads",
+   "value": 67231,
+   "updated": "2026-12-09"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "Qwen3-Embedding-0.6B",
+   "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+   "kind": "downloads",
+   "value": 4307846,
+   "updated": "2026-04-20"
+  },
+  {
+   "section": "Dense embeddings",
+   "name": "Sentence Transformers",
+   "url": "https://github.com/huggingface/sentence-transformers",
+   "kind": "stars",
+   "value": 19437,
+   "updated": "2026-12-24"
+  },
+  {
+   "section": "Lexical and sparse",
+   "name": "bm25s",
+   "url": "https://github.com/xhluca/bm25s",
+   "kind": "stars",
+   "value": 1864,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Lexical and sparse",
+   "name": "mSlideOn",
+   "url": "https://huggingface.co/lightonai/mSlideOn",
+   "kind": "downloads",
+   "value": 565,
+   "updated": "2026-10-20"
+  },
+  {
+   "section": "Lexical and sparse",
+   "name": "rank_bm25",
+   "url": "https://github.com/dorianbrown/rank_bm25",
+   "kind": "stars",
+   "value": 1438,
+   "updated": "2026-05-02"
+  },
+  {
+   "section": "Lexical and sparse",
+   "name": "SPLADE v3",
+   "url": "https://huggingface.co/naver/splade-v3",
+   "kind": "downloads",
+   "value": 83303,
+   "updated": "2025-06-30"
+  },
+  {
+   "section": "Late interaction (multi-vector)",
+   "name": "ColBERT",
+   "url": "https://github.com/stanford-futuredata/ColBERT",
+   "kind": "stars",
+   "value": 3972,
+   "updated": "2025-10-14"
+  },
+  {
+   "section": "Late interaction (multi-vector)",
+   "name": "ColPali",
+   "url": "https://github.com/illuin-tech/colpali",
+   "kind": "stars",
+   "value": 2873,
+   "updated": "2026-09-21"
+  },
+  {
+   "section": "Late interaction (multi-vector)",
+   "name": "granite-embedding-748m-vision-r2",
+   "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2",
+   "kind": "downloads",
+   "value": 2500,
+   "updated": "2026-12-01"
+  },
+  {
+   "section": "Late interaction (multi-vector)",
+   "name": "pplx-embed-v2-late-0.6b",
+   "url": "https://huggingface.co/perplexity-ai/pplx-embed-v2-late-0.6b",
+   "kind": "downloads",
+   "value": 1577,
+   "updated": "2026-10-22"
+  },
+  {
+   "section": "Late interaction (multi-vector)",
+   "name": "PyLate",
+   "url": "https://github.com/lightonai/pylate",
+   "kind": "stars",
+   "value": 922,
+   "updated": "2026-07-23"
+  },
+  {
+   "section": "Annotation, summaries and graphs",
+   "name": "GraphRAG",
+   "url": "https://github.com/microsoft/graphrag",
+   "kind": "stars",
+   "value": 37547,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Annotation, summaries and graphs",
+   "name": "LightRAG",
+   "url": "https://github.com/HKUDS/LightRAG",
+   "kind": "stars",
+   "value": 41345,
+   "updated": "2026-12-25"
+  },
+  {
+   "section": "Annotation, summaries and graphs",
+   "name": "RAPTOR",
+   "url": "https://github.com/parthsarthi03/raptor",
+   "kind": "stars",
+   "value": 1799,
+   "updated": "2024-09-03"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Chroma",
+   "url": "https://github.com/chroma-core/chroma",
+   "kind": "stars",
+   "value": 29965,
+   "updated": "2026-12-25"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Elasticsearch",
+   "url": "https://github.com/elastic/elasticsearch",
+   "kind": "stars",
+   "value": 79677,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "FAISS",
+   "url": "https://github.com/facebookresearch/faiss",
+   "kind": "stars",
+   "value": 42187,
+   "updated": "2026-12-24"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "LanceDB",
+   "url": "https://github.com/lancedb/lancedb",
+   "kind": "stars",
+   "value": 12162,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Milvus",
+   "url": "https://github.com/milvus-io/milvus",
+   "kind": "stars",
+   "value": 46960,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "OpenSearch",
+   "url": "https://github.com/opensearch-project/OpenSearch",
+   "kind": "stars",
+   "value": 14195,
+   "updated": "2026-12-24"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "pgvector",
+   "url": "https://github.com/pgvector/pgvector",
+   "kind": "stars",
+   "value": 24137,
+   "updated": "2026-12-26"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Qdrant",
+   "url": "https://github.com/qdrant/qdrant",
+   "kind": "stars",
+   "value": 36206,
+   "updated": "2026-12-27"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Tantivy",
+   "url": "https://github.com/quickwit-oss/tantivy",
+   "kind": "stars",
+   "value": 16652,
+   "updated": "2026-12-24"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Vespa",
+   "url": "https://github.com/vespa-engine/vespa",
+   "kind": "stars",
+   "value": 7232,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Indexes and search engines",
+   "name": "Weaviate",
+   "url": "https://github.com/weaviate/weaviate",
+   "kind": "stars",
+   "value": 17023,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Finding the relevant passage",
+   "name": "bge-reranker-v2-m3",
+   "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+   "kind": "downloads",
+   "value": 12716059,
+   "updated": "2024-06-24"
+  },
+  {
+   "section": "Finding the relevant passage",
+   "name": "Haystack",
+   "url": "https://github.com/deepset-ai/haystack",
+   "kind": "stars",
+   "value": 27338,
+   "updated": "2026-12-25"
+  },
+  {
+   "section": "Finding the relevant passage",
+   "name": "Nemotron-3.5-Rerank-1B",
+   "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16",
+   "kind": "downloads",
+   "value": 34911,
+   "updated": "2026-12-09"
+  },
+  {
+   "section": "Finding the relevant passage",
+   "name": "RAGatouille",
+   "url": "https://github.com/AnswerDotAI/RAGatouille",
+   "kind": "stars",
+   "value": 3984,
+   "updated": "2025-05-17"
+  },
+  {
+   "section": "Finding the relevant passage",
+   "name": "RAGFlow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "kind": "stars",
+   "value": 96006,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Finding the relevant passage",
+   "name": "txtai",
+   "url": "https://github.com/neuml/txtai",
+   "kind": "stars",
+   "value": 13913,
+   "updated": "2026-12-27"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "BAML",
+   "url": "https://github.com/BoundaryML/baml",
+   "kind": "stars",
+   "value": 9724,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "Clairic",
+   "url": "https://huggingface.co/Cloudflare/clairic",
+   "kind": "downloads",
+   "value": 4192,
+   "updated": "2026-11-18"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "GLiNER",
+   "url": "https://github.com/urchade/GLiNER",
+   "kind": "stars",
+   "value": 4410,
+   "updated": "2026-12-24"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "GLiNER2",
+   "url": "https://github.com/fastino-ai/GLiNER2",
+   "kind": "stars",
+   "value": 2564,
+   "updated": "2026-12-23"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "Instructor",
+   "url": "https://github.com/567-labs/instructor",
+   "kind": "stars",
+   "value": 14230,
+   "updated": "2026-12-22"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "LangExtract",
+   "url": "https://github.com/google/langextract",
+   "kind": "stars",
+   "value": 39907,
+   "updated": "2026-12-23"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "lift",
+   "url": "https://huggingface.co/datalab-to/lift",
+   "kind": "downloads",
+   "value": 1532,
+   "updated": "2026-12-04"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "NuExtract3",
+   "url": "https://huggingface.co/numind/NuExtract3",
+   "kind": "downloads",
+   "value": 19097,
+   "updated": "2026-08-20"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "Outlines",
+   "url": "https://github.com/dottxt-ai/outlines",
+   "kind": "stars",
+   "value": 16075,
+   "updated": "2026-12-01"
+  },
+  {
+   "section": "Document extraction: fields and entities",
+   "name": "spaCy",
+   "url": "https://github.com/explosion/spaCy",
+   "kind": "stars",
+   "value": 34177,
+   "updated": "2026-12-25"
+  },
+  {
+   "section": "Document question answering",
+   "name": "deberta-v3-large-squad2",
+   "url": "https://huggingface.co/deepset/deberta-v3-large-squad2",
+   "kind": "downloads",
+   "value": 6320,
+   "updated": "2024-09-24"
+  },
+  {
+   "section": "Document question answering",
+   "name": "Inola Resolver",
+   "url": "https://inola.ai/docs/models/resolver/"
+  },
+  {
+   "section": "Document question answering",
+   "name": "Kotaemon",
+   "url": "https://github.com/Cinnamon/kotaemon",
+   "kind": "stars",
+   "value": 25979,
+   "updated": "2026-07-14"
+  },
+  {
+   "section": "Document question answering",
+   "name": "OCC-RAG-2B",
+   "url": "https://huggingface.co/occ-ai/OCC-RAG-2B",
+   "kind": "downloads",
+   "value": 924,
+   "updated": "2026-11-28"
+  },
+  {
+   "section": "Document question answering",
+   "name": "PaperQA",
+   "url": "https://github.com/Future-House/paper-qa",
+   "kind": "stars",
+   "value": 9835,
+   "updated": "2026-12-14"
+  },
+  {
+   "section": "Document question answering",
+   "name": "roberta-base-squad2",
+   "url": "https://huggingface.co/deepset/roberta-base-squad2",
+   "kind": "downloads",
+   "value": 246056,
+   "updated": "2024-09-24"
+  },
+  {
+   "section": "Document question answering",
+   "name": "Turion Extract alpha",
+   "url": "https://huggingface.co/turion-ai/turion-extract-alpha",
+   "kind": "downloads",
+   "value": 53,
+   "updated": "2026-11-11"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "aplomb-1",
+   "url": "https://huggingface.co/empiriolabsai/aplomb-1",
+   "kind": "downloads",
+   "value": 162,
+   "updated": "2026-11-12"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "Bitsy-3.3B",
+   "url": "https://huggingface.co/chowderai/Bitsy-3.3B",
+   "kind": "downloads",
+   "value": 298,
+   "updated": "2026-11-19"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "deberta-v3-large-zeroshot-v2.0",
+   "url": "https://huggingface.co/MoritzLaurer/deberta-v3-large-zeroshot-v2.0",
+   "kind": "downloads",
+   "value": 205389,
+   "updated": "2024-04-11"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "Decision 3.0 (d3)",
+   "url": "https://huggingface.co/vllm-sr/d3",
+   "kind": "downloads",
+   "value": 2379,
+   "updated": "2026-11-02"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "GLiClass",
+   "url": "https://github.com/Knowledgator/GLiClass",
+   "kind": "stars",
+   "value": 604,
+   "updated": "2026-12-16"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "Inola Decider",
+   "url": "https://inola.ai/docs/models/decider/"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "nli-deberta-v3-base",
+   "url": "https://huggingface.co/cross-encoder/nli-deberta-v3-base",
+   "kind": "downloads",
+   "value": 209826,
+   "updated": "2025-04-11"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "QEV-2B",
+   "url": "https://huggingface.co/ken-jo/QEV-2B",
+   "kind": "downloads",
+   "value": 138,
+   "updated": "2026-11-17"
+  },
+  {
+   "section": "Yes/no decisions and classification",
+   "name": "SetFit",
+   "url": "https://github.com/huggingface/setfit",
+   "kind": "stars",
+   "value": 2893,
+   "updated": "2026-11-17"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "ContractNLI",
+   "url": "https://github.com/stanfordnlp/contract-nli",
+   "kind": "stars",
+   "value": 16,
+   "updated": "2022-02-11"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "CUAD",
+   "url": "https://github.com/The-Atticus-Project/cuad",
+   "kind": "stars",
+   "value": 584,
+   "updated": "2023-07-13"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "ExtractBench",
+   "url": "https://github.com/run-llama/ExtractBench",
+   "kind": "stars",
+   "value": 137,
+   "updated": "2026-12-28"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "FinanceBench",
+   "url": "https://github.com/patronus-ai/financebench",
+   "kind": "stars",
+   "value": 408,
+   "updated": "2024-12-03"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "LongBench",
+   "url": "https://github.com/THUDM/LongBench",
+   "kind": "stars",
+   "value": 1257,
+   "updated": "2025-01-15"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "LongHisDoc",
+   "url": "https://github.com/SCUT-DLVCLab/LongHisDoc",
+   "kind": "stars",
+   "value": 8,
+   "updated": "2026-11-16"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "MMLongBench-Doc",
+   "url": "https://github.com/mayubo2333/MMLongBench-Doc",
+   "kind": "stars",
+   "value": 159,
+   "updated": "2025-09-28"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "olmOCR-Bench",
+   "url": "https://github.com/allenai/olmocr",
+   "kind": "stars",
+   "value": 19890,
+   "updated": "2026-03-25"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "OmniDocBench",
+   "url": "https://github.com/opendatalab/OmniDocBench",
+   "kind": "stars",
+   "value": 2234,
+   "updated": "2026-12-17"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "ParseBench-2",
+   "url": "https://huggingface.co/datasets/llamaindex/ParseBench-2",
+   "kind": "downloads",
+   "value": 145275,
+   "updated": "2026-12-24"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "Qasper",
+   "url": "https://allenai.org/data/qasper"
+  },
+  {
+   "section": "Benchmarks",
+   "name": "SQuAD 2.0",
+   "url": "https://rajpurkar.github.io/SQuAD-explorer/"
+  },
+  {
+   "section": "Datasets",
+   "name": "CUAD",
+   "url": "https://huggingface.co/datasets/theatticusproject/cuad",
+   "kind": "downloads",
+   "value": 22681,
+   "updated": "2023-01-02"
+  },
+  {
+   "section": "Datasets",
+   "name": "MAUD",
+   "url": "https://huggingface.co/datasets/theatticusproject/maud",
+   "kind": "downloads",
+   "value": 24610,
+   "updated": "2023-01-02"
+  },
+  {
+   "section": "Datasets",
+   "name": "LexGLUE",
+   "url": "https://huggingface.co/datasets/coastalcph/lex_glue",
+   "kind": "downloads",
+   "value": 134631,
+   "updated": "2024-01-04"
+  },
+  {
+   "section": "Datasets",
+   "name": "LegalBench",
+   "url": "https://huggingface.co/datasets/nguha/legalbench",
+   "kind": "downloads",
+   "value": 60108,
+   "updated": "2026-03-30"
+  },
+  {
+   "section": "Datasets",
+   "name": "ALEA defined terms",
+   "url": "https://huggingface.co/datasets/alea-institute/alea-defined-terms",
+   "kind": "downloads",
+   "value": 131,
+   "updated": "2026-11-21"
+  },
+  {
+   "section": "Datasets",
+   "name": "Kleister NDA",
+   "url": "https://github.com/applicaai/kleister-nda",
+   "kind": "stars",
+   "value": 61,
+   "updated": "2021-08-18"
+  },
+  {
+   "section": "Datasets",
+   "name": "EDGAR-CORPUS",
+   "url": "https://huggingface.co/datasets/eloukas/edgar-corpus",
+   "kind": "downloads",
+   "value": 31584,
+   "updated": "2023-07-14"
+  },
+  {
+   "section": "Datasets",
+   "name": "FinQA",
+   "url": "https://huggingface.co/datasets/ibm-research/finqa",
+   "kind": "downloads",
+   "value": 9133,
+   "updated": "2024-06-06"
+  },
+  {
+   "section": "Datasets",
+   "name": "TAT-QA",
+   "url": "https://huggingface.co/datasets/next-tat/TAT-QA",
+   "kind": "downloads",
+   "value": 12624,
+   "updated": "2024-10-11"
+  },
+  {
+   "section": "Datasets",
+   "name": "NarrativeQA",
+   "url": "https://huggingface.co/datasets/deepmind/narrativeqa",
+   "kind": "downloads",
+   "value": 19786,
+   "updated": "2024-03-06"
+  },
+  {
+   "section": "Datasets",
+   "name": "peS2o",
+   "url": "https://huggingface.co/datasets/allenai/peS2o",
+   "kind": "downloads",
+   "value": 34236,
+   "updated": "2024-10-13"
+  },
+  {
+   "section": "Datasets",
+   "name": "Pile of Law",
+   "url": "https://huggingface.co/datasets/pile-of-law/pile-of-law",
+   "kind": "downloads",
+   "value": 12847,
+   "updated": "2026-07-18"
+  }
+ ]
+}
