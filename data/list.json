@@ -539,6 +539,11 @@
   },
   {
    "section": "Document question answering",
+   "name": "Inola Resolver",
+   "url": "https://inola.ai/docs/models/resolver/"
+  },
+  {
+   "section": "Document question answering",
    "name": "Kotaemon",
    "url": "https://github.com/Cinnamon/kotaemon",
    "kind": "stars",
